@@ -27,6 +27,7 @@ jobs:
           python-version: "3.12"
       - name: Build and verify
         run: |
+          python3 -m unittest discover -s tests -v
           python3 build.py
           git diff --exit-code || { echo "::error::Generated files are stale. Run python3 build.py and commit."; exit 1; }
           python3 check.py

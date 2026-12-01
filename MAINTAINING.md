@@ -37,3 +37,26 @@ python3 build.py && python3 check.py
 git add -A && git commit -m "..." && git push
 ```
 Pushing to `main` runs `.github/workflows/pages.yml`: build, fail on stale generated files, run `check.py`, deploy to Pages. Preview locally with `python3 -m http.server` (the 404 page uses the deployed `/LINTHESIS/` path).
+
+## One-click GitHub sync
+
+Run `python3 sync_github.py --publish --wait`, or double-click `同步个人主页.command` on macOS. The launcher adds Homebrew to PATH and runs from this repository, so it works independently of the terminal's current folder. Requirements: Python 3.9+, Git and existing GitHub push access. `gh` is optional for discovery; when installed it uses its existing sign-in, otherwise public REST requests need no token. No model API, secrets file or recurring schedule is needed.
+
+- `--dry-run`: fetch and show the automatic entries without changing files.
+- No flags: refresh `data/github-projects.json`, build both languages and check links locally.
+- `--publish --wait`: require a clean `main` with the configured GitHub origin, fast-forward from the remote, synchronize, build, check, commit only the generated snapshot/home/Lab files, push and wait for the matching Pages run. Local unpublished commits or unrelated edits stop publication. If push or deployment fails, the command exits with an error instead of claiming the site is live.
+- Configure `data/github-sync.json`: `owner`, `publish_repository`, `since` (creation date cutoff, currently 2026-11-22), `exclude` (repository names), and optional `overrides` keyed by lowercase repository name. Each override can supply `name`, `zh`, `en` for bilingual display. Repositories are fetched in creation order with pagination; there is no permanent 'seen' cursor, so an empty repository can be picked up later when it gains content.
+- Only public, owned, non-fork, non-archived repositories with content are eligible. Failures fetching GitHub abort before writing. Managed entries no longer in the eligible public list disappear on the next successful sync.
+- Existing Works, Books, Writing and Lab links are recognized by repository or GitHub Pages URL, ignoring case and trailing slashes. Already represented projects are skipped. The build repeats deduplication so promoting an automatic entry to a full project immediately takes precedence.
+- New entries appear first in Lab, with the first `home.lab_count` also shown on the homepage. Curated project order, screenshots, and handwritten bilingual content are preserved. Automatic entries use the public GitHub description in its original language; without a description, use a neutral localized link description. Add a description in GitHub's About box, or override both languages here. Automatic discovery does not invent feature lists, translate with a model, capture screenshots or promote entries to Selected work; full project pages still follow the editorial workflow above.
+- `data/github-projects.json` is generated; edit the config or curated content instead. It has no run timestamp, so repeating an unchanged sync produces no extra commit. Build/check failure restores the previous snapshot and rebuilds it; nothing is pushed.
+
+Example bilingual override:
+
+```json
+"overrides": {
+  "my-new-app": {"name": "My New App", "zh": "简短的中文介绍。", "en": "A short English description."}
+}
+```
+
+Run synchronization regression tests with `python3 -m unittest discover -s tests -v`. The Pages workflow runs them before build verification.

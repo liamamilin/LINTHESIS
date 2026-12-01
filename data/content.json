@@ -82,6 +82,92 @@
       }
     },
     {
+      "title": "活体英语 · Living English",
+      "sub": "A1–B2 互动自学书",
+      "kind": "网站 / 互动学习",
+      "one_liner": "从动词、时态到语气，用互动实验、微故事和手打练习，逐步建立英语表达。",
+      "intro": "以六个递进章节组织英语自学：从句子的事件核心开始，逐步加入时态、空间、从句、精炼表达和虚拟语气。每章先用互动小实验呈现表达问题，再通过可点读的微故事和三道手打练习巩固；最后可用限时小测回顾常见误区并导出诊断海报。",
+      "features": [
+        "六个递进章节，覆盖句子核心、时态、场景、从句、精炼表达和语气",
+        "动词心脏、冠词雷达、三维介词盒等可操作的语言实验",
+        "每章配微故事、词块点读与三道手打输出练习",
+        "60 秒、8 道题的英语误区小测，可导出 PNG 诊断海报",
+        "纯前端交互，保存章节完成进度"
+      ],
+      "related": [
+        [
+          "works",
+          "living-english-c1-c2",
+          "继续探索信息重心、语域与修辞的进阶表达。"
+        ]
+      ],
+      "slug": "living-english-a1-b2",
+      "stage": "live",
+      "status": "已上线",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript · Web Speech · Canvas",
+      "cover": "img/projects/living-english-a1-b2.jpg",
+      "gallery": [
+        "img/projects/living-english-a1-b2.jpg",
+        "img/projects/living-english-a1-b2-lab.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "开始学习",
+          "url": "https://liamamilin.github.io/Living-English-A-B2/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Living-English-A-B2"
+        }
+      ]
+    },
+    {
+      "title": "活体英语 · 第二册",
+      "sub": "C1–C2 语域与修辞互动课",
+      "kind": "网站 / 互动学习",
+      "one_liner": "通过互动模拟与改写练习，探索英语中的信息重心、潜台词、语域和修辞。",
+      "intro": "面向进阶英语表达的互动自学书。六章依次探索信息框架与句尾重心、倒装与名词化、精准搭配、委婉表达、语域切换，以及隐喻与反讽。通过交互模拟观察表达选择，再结合微故事和改写练习，比较同一信息在不同语境下的呈现方式。",
+      "features": [
+        "六个递进章节，覆盖信息组织、精准表达、外交语气、语域和修辞",
+        "注意力热力图、潜台词 X 光与语域换挡器等互动模拟",
+        "微故事点读与 18 道手打输出挑战，练习改写与表达选择",
+        "60 秒、8 道题的潜台词小测，可导出 PNG 海报",
+        "纯前端交互，保存章节完成进度"
+      ],
+      "related": [
+        [
+          "works",
+          "living-english-a1-b2",
+          "回到句子、时态与从句的基础互动练习。"
+        ]
+      ],
+      "slug": "living-english-c1-c2",
+      "stage": "live",
+      "status": "已上线",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript · Web Speech · Canvas",
+      "cover": "img/projects/living-english-c1-c2.jpg",
+      "gallery": [
+        "img/projects/living-english-c1-c2.jpg",
+        "img/projects/living-english-c1-c2-lab.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "开始学习",
+          "url": "https://liamamilin.github.io/Living-English-C12/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Living-English-C12"
+        }
+      ]
+    },
+    {
       "sub": "音乐风格听觉图鉴",
       "kind": "网站 / 音乐探索",
       "one_liner": "沿音乐谱系浏览风格，用听辨线索与生成样曲，比较节奏、音色和编制。",

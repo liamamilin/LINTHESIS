@@ -6,6 +6,7 @@ import json
 import struct
 from pathlib import Path
 from urllib.parse import urlparse
+from sync_github import merged_lab
 
 ROOT = Path(__file__).parent
 SITE_URL = "https://liamamilin.github.io/LINTHESIS/"
@@ -414,6 +415,9 @@ def build(lang):
     LANG, OFF = lang, 1 if lang == "en" else 0
     fn = "content.json" if lang == "zh" else "content.en.json"
     C = json.loads((ROOT / "data" / fn).read_text(encoding="utf-8"))
+    github_projects = ROOT / "data" / "github-projects.json"
+    if github_projects.exists():
+        C["lab"] = merged_lab(C, json.loads(github_projects.read_text(encoding="utf-8")), lang)
     S, T = C["site"], UI[lang]
     generate()
 

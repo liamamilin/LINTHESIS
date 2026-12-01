@@ -82,6 +82,92 @@
       }
     },
     {
+      "title": "Living English · Vol. I",
+      "sub": "An interactive A1–B2 self-study book",
+      "kind": "Website / Interactive learning",
+      "one_liner": "Build English expression through interactive experiments, micro-stories and typed practice, from sentence cores to tone.",
+      "intro": "Six progressive chapters begin with a sentence’s event core and add time, space, clauses, density and hypothetical meaning. Each chapter pairs interactive language experiments with playable micro-stories and three typed-output tasks. A timed quiz revisits common mistakes and exports a diagnosis poster.",
+      "features": [
+        "Six progressive chapters covering sentence cores, time, scenes, clauses, density and tone",
+        "Hands-on experiments including a verb heartbeat, article radar and 3D preposition box",
+        "Micro-stories, spoken chunks and three typed-output tasks per chapter",
+        "An eight-question, 60-second quiz with PNG diagnosis-poster export",
+        "Frontend-only interaction with saved chapter progress"
+      ],
+      "related": [
+        [
+          "works",
+          "living-english-c1-c2",
+          "Continue with framing, register and rhetoric in the advanced volume."
+        ]
+      ],
+      "slug": "living-english-a1-b2",
+      "stage": "live",
+      "status": "Live",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript · Web Speech · Canvas",
+      "cover": "img/projects/living-english-a1-b2.jpg",
+      "gallery": [
+        "img/projects/living-english-a1-b2.jpg",
+        "img/projects/living-english-a1-b2-lab.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Start learning",
+          "url": "https://liamamilin.github.io/Living-English-A-B2/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Living-English-A-B2"
+        }
+      ]
+    },
+    {
+      "title": "Living English · Vol. II",
+      "sub": "Interactive C1–C2 discourse and rhetoric",
+      "kind": "Website / Interactive learning",
+      "one_liner": "Explore framing, subtext, register and rhetoric through interactive simulations and typed rewrites.",
+      "intro": "An interactive self-study book for advanced English expression. Six chapters explore framing and end-focus, inversion and nominalization, precise collocations, diplomatic language, register shifts, metaphor and irony. Simulations, micro-stories and typed rewrites show how different choices shape the same message.",
+      "features": [
+        "Six progressive chapters covering framing, precision, diplomacy, register and rhetoric",
+        "Interactive attention heatmaps, subtext scanners and register-shifting simulations",
+        "Playable micro-stories and 18 typed-output challenges",
+        "An eight-question, 60-second subtext quiz with PNG poster export",
+        "Frontend-only interaction with saved chapter progress"
+      ],
+      "related": [
+        [
+          "works",
+          "living-english-a1-b2",
+          "Revisit sentence cores, time and clauses through foundational experiments."
+        ]
+      ],
+      "slug": "living-english-c1-c2",
+      "stage": "live",
+      "status": "Live",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript · Web Speech · Canvas",
+      "cover": "img/projects/living-english-c1-c2.jpg",
+      "gallery": [
+        "img/projects/living-english-c1-c2.jpg",
+        "img/projects/living-english-c1-c2-lab.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Start learning",
+          "url": "https://liamamilin.github.io/Living-English-C12/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Living-English-C12"
+        }
+      ]
+    },
+    {
       "sub": "An atlas of musical styles you can hear",
       "kind": "Website / Music exploration",
       "one_liner": "Explore musical lineages through listening cues and generated samples, comparing rhythm, timbre and instrumentation.",

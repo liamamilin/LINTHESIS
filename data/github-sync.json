@@ -1,0 +1,13 @@
+{
+  "owner": "liamamilin",
+  "publish_repository": "liamamilin/LINTHESIS",
+  "since": "2026-11-22",
+  "exclude": ["LINTHESIS"],
+  "overrides": {
+    "lexilens": {
+      "name": "LexiLens · 英语词汇生长花园",
+      "zh": "用可讨论对象、词簇和互动玩具探索英语词汇，建立大词与小词之间的联系。",
+      "en": "Explore English vocabulary through referents, word clusters and interactive toys, connecting broad concepts with specific words."
+    }
+  }
+}
