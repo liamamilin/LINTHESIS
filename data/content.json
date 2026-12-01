@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "music-taxonomy",
       "lookbook",
       "aide",
       "research2video",
@@ -79,6 +80,54 @@
         "caption": "从适用场景到完整指令 · 实机界面",
         "cta": "了解 Glint"
       }
+    },
+    {
+      "sub": "音乐风格听觉图鉴",
+      "kind": "网站 / 音乐探索",
+      "one_liner": "沿音乐谱系浏览风格，用听辨线索与生成样曲，比较节奏、音色和编制。",
+      "intro": "一张可以边看边听的音乐风格图鉴。沿分区、家族与子风格探索，结合中英文名称、起源背景和听辨线索认识音乐；也可以跨家族筛选节奏与音色，顺着影响关系和“对照听”链接比较相邻风格。Mureka 生成样曲用于突出各条目的声音特征，并附制作提示与查阅资料。",
+      "features": [
+        "10 个分区、51 个家族与 199 个条目，呈现风格、传统和表演形式的层级关系",
+        "177 首 Mureka 生成样曲，结合节奏、音色与编制线索对照聆听",
+        "按名称、别名、地区搜索，叠加条目类型与声音特征筛选",
+        "通过影响关系和“对照听”链接，在相关风格之间继续探索",
+        "条目附制作提示与来源资料，帮助从听感继续追问音乐背景"
+      ],
+      "related": [
+        [
+          "works",
+          "human-knowledge-atlas",
+          "从音乐的分类与关系，继续探索其他领域的知识结构。"
+        ],
+        [
+          "works",
+          "primal-os",
+          "体验另一个结合语言、音乐与互动场景的项目。"
+        ]
+      ],
+      "title": "Music Taxonomy",
+      "slug": "music-taxonomy",
+      "stage": "live",
+      "status": "已上线",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript · HTML Audio",
+      "cover": "img/projects/music-taxonomy.jpg",
+      "gallery": [
+        "img/projects/music-taxonomy.jpg",
+        "img/projects/music-taxonomy-detail.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "访问图鉴",
+          "url": "https://liamamilin.github.io/music-taxonomy/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/music-taxonomy"
+        }
+      ]
     },
     {
       "title": "Primal OS",

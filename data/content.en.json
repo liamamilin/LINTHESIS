@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "music-taxonomy",
       "lookbook",
       "aide",
       "research2video",
@@ -79,6 +80,54 @@
         "caption": "From the right context to a complete instruction · actual interface",
         "cta": "Explore Glint"
       }
+    },
+    {
+      "sub": "An atlas of musical styles you can hear",
+      "kind": "Website / Music exploration",
+      "one_liner": "Explore musical lineages through listening cues and generated samples, comparing rhythm, timbre and instrumentation.",
+      "intro": "A music atlas for browsing and listening. Explore regions, families and substyles through Chinese and English names, historical context and listening cues. Filter rhythm and sound across families, then follow influence and listening-comparison links to related styles. Mureka-generated samples highlight each entry’s sonic features, alongside production prompts and reference links.",
+      "features": [
+        "199 entries across 10 sections and 51 families, connecting styles, traditions and performance forms",
+        "177 Mureka-generated samples with listening cues for rhythm, timbre and instrumentation",
+        "Search names, aliases and regions, and combine entry-type and sound filters",
+        "Follow influence and listening-comparison links between related musical styles",
+        "Production prompts and reference links support further exploration"
+      ],
+      "related": [
+        [
+          "works",
+          "human-knowledge-atlas",
+          "Explore knowledge structures in other fields through another interactive atlas."
+        ],
+        [
+          "works",
+          "primal-os",
+          "Try another project that brings language, music and interactive scenes together."
+        ]
+      ],
+      "title": "Music Taxonomy",
+      "slug": "music-taxonomy",
+      "stage": "live",
+      "status": "Live",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript · HTML Audio",
+      "cover": "img/projects/music-taxonomy.jpg",
+      "gallery": [
+        "img/projects/music-taxonomy.jpg",
+        "img/projects/music-taxonomy-detail.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Explore the atlas",
+          "url": "https://liamamilin.github.io/music-taxonomy/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/music-taxonomy"
+        }
+      ]
     },
     {
       "title": "Primal OS",
