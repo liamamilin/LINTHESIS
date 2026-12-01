@@ -4,32 +4,12 @@
   "projects": [
     {
       "repository": "liamamilin/LexiLens",
-      "name": "LexiLens",
+      "name": "LexiLens · 英语词汇生长花园",
       "url": "https://github.com/liamamilin/LexiLens",
       "created_at": "2026-12-01T07:01:38Z",
       "description": {
-        "zh": "查看项目说明、源码与使用方式。",
-        "en": "Explore the project documentation, source code and usage on GitHub."
-      }
-    },
-    {
-      "repository": "liamamilin/Living-English-C12",
-      "name": "Living-English-C12",
-      "url": "https://github.com/liamamilin/Living-English-C12",
-      "created_at": "2026-12-01T06:41:20Z",
-      "description": {
-        "zh": "查看项目说明、源码与使用方式。",
-        "en": "Explore the project documentation, source code and usage on GitHub."
-      }
-    },
-    {
-      "repository": "liamamilin/Living-English-A-B2",
-      "name": "Living-English-A-B2",
-      "url": "https://github.com/liamamilin/Living-English-A-B2",
-      "created_at": "2026-12-01T06:28:29Z",
-      "description": {
-        "zh": "查看项目说明、源码与使用方式。",
-        "en": "Explore the project documentation, source code and usage on GitHub."
+        "zh": "用可讨论对象、词簇和互动玩具探索英语词汇，建立大词与小词之间的联系。",
+        "en": "Explore English vocabulary through referents, word clusters and interactive toys, connecting broad concepts with specific words."
       }
     }
   ]
