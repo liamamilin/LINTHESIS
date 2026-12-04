@@ -12,6 +12,7 @@ Optional: `video` + `poster`, `note`, `feature` (long-form page, see Lookbook), 
 
 - **stage**, **status**: retained as maintenance metadata only. Do not render lifecycle badges, stage-based groups, status rows or development-stage notes on public pages. The Works index follows the order of `projects`; project and book pages focus on their content and access links. `maintenance_note` is also not rendered.
 - **links**: a list of `{"kind", "label", "url"}`. Kinds: `demo` (try online), `download` (installer or release), `source` (code), `external` (anything else). The page shows the buttons in that order, and the closing call to action follows the kinds present: demo → "try", download → "download", otherwise "follow". Add a link only if it really exists; never infer one from a status. Set `"cta": "explore"` to override.
+- A showcase without a verified public access link can use `"links": []`. Its page keeps the description, real media and related works, while omitting access buttons and the closing access section. Do not publish a local filesystem or localhost address as a visitor link.
 - **related**: `[kind, url, reason]` with kind `works`, `books`, `writing` or `lab`; works and books must exist in the data. Keep it to a few hand-picked entries, each with a reason.
 
 ## Add a book, article series or experiment

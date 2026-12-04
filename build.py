@@ -265,6 +265,7 @@ def project_detail(p, ab):
     f, ti = p.get("feature", {}), p["title"]
     links = sorted(p["links"], key=lambda l: LINK_KINDS.index(l["kind"]))
     btns = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{l["url"]}">{e(l["label"])} ↗</a>' for i, l in enumerate(links))
+    access = f'<div class="btns">{btns}</div>' if links else ""
     kinds = {l["kind"] for l in links}
     cta = p.get("cta") or ("try" if "demo" in kinds else "download" if "download" in kinds else "follow")
     meta = "".join(f"<div><dt>{k}</dt><dd>{e(v)}</dd></div>" for k, v in
@@ -303,14 +304,16 @@ def project_detail(p, ab):
     out.append(sec_(T["f_tech"] if tech else T["s_stack"], (f'<dl class="tech">{tech}</dl>' if tech else "") + f'<dl class="meta">{meta}</dl>'))
     if p.get("related"):
         out.append(sec_(T["f_related"], related_html(p["related"])))
+    closing = (f'<section class="f-cta"><h2>{T["cta_title"][cta]}</h2>{access}</section>'
+               if links else "")
     return f"""<article class="feature">
 <header class="f-head"><nav class="crumbs" aria-label="breadcrumb"><a href="../">{T["h_works_short"]}</a> / <span>{e(p["title"])}</span></nav>
 <p class="kicker">{e(p["kind"])}</p><h1>{e(p["title"])}</h1><p class="zh">{e(p["sub"])}</p>
 <p class="one">{e(p["one_liner"])}</p>
-<div class="btns">{btns}</div></header>
+{access}</header>
 {media}
 {"".join(out)}
-<section class="f-cta"><h2>{T["cta_title"][cta]}</h2><div class="btns">{btns}</div></section>
+{closing}
 </article>"""
 
 

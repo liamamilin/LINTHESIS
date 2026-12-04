@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "creator-studio",
       "semantic-direction-theater",
       "music-taxonomy",
       "lookbook",
@@ -81,6 +82,64 @@
         "caption": "From the right context to a complete instruction · actual interface",
         "cta": "Explore Glint"
       }
+    },
+    {
+      "slug": "creator-studio",
+      "stage": "project",
+      "status": "",
+      "platform": "macOS · Local web workspace",
+      "tech": "JavaScript · Python · FFmpeg · VoxCPM2",
+      "cover": "img/projects/creator-studio.png",
+      "gallery": [
+        "img/projects/creator-studio.png"
+      ],
+      "links": [],
+      "title": "Creator Studio",
+      "sub": "Start with a form of expression you like",
+      "kind": "Software / Video and music creation",
+      "one_liner": "Explore video and music examples, choose a form of expression, and turn your own idea into a creative plan.",
+      "intro": "Creator Studio brings video and music forms into a browsable workspace. Explore examples and explanations, then start a project with your own words, story or sound idea. Save drafts, production plans and linked finished work. Dynamic typography supports local silent or narrated video rendering; other forms provide their own planning structures and production handoff materials.",
+      "features": [
+        "31 forms of expression: 17 video and 14 music categories, browsable by medium, category and keyword",
+        "Examples, original filled-in briefs and form explanations help with creative choices",
+        "Fillable plans, saved drafts, project versions and exportable production packages",
+        "Continue editing projects and link finished pieces in My Creations",
+        "Local silent or narrated dynamic typography videos, with saving and rendering as separate actions"
+      ],
+      "feature": {
+        "numbers": [
+          [
+            "31",
+            "forms of expression"
+          ],
+          [
+            "17",
+            "video categories"
+          ],
+          [
+            "14",
+            "music categories"
+          ]
+        ],
+        "problem": "An idea does not always arrive with a format. Dynamic typography, illustration, infographics, solo instruments and ambient music each offer a different way to express it. Creator Studio makes those choices visible before you fill a plan with your own content.",
+        "use": [
+          "Choose video and music forms for a story, viewpoint or brand idea.",
+          "Organize scattered material into a saved, revisable creative plan.",
+          "Compare examples, refine a project and hand it to the appropriate production tools."
+        ]
+      },
+      "related": [
+        [
+          "works",
+          "research2video",
+          "Organize research, scripts, finished videos and publishing around a recurring column."
+        ],
+        [
+          "works",
+          "music-taxonomy",
+          "Compare musical styles and samples to explore the sound you want."
+        ]
+      ]
     },
     {
       "title": "Semantic Direction Theater",
@@ -1407,9 +1466,14 @@
       "desc": "How to design, build, debug, evaluate and productionize agent systems, understanding the mechanics without leaning on framework abstractions."
     },
     {
-      "url": "https://liamamilin.github.io/vibe-coding-2026/",
-      "theme": "AI coding",
-      "desc": "Building personal tools with AI: from turning a need into a prompt to setup, UI, databases and backend APIs."
+      "url": "https://liamamilin.github.io/Narrative_Construction/",
+      "theme": "Narrative",
+      "desc": "Examine the relationships between facts, definitions and action scripts, then practice testing and reframing an interpretation."
+    },
+    {
+      "url": "https://liamamilin.github.io/Heritable-Cognitive-Scaffold/",
+      "theme": "Cognition",
+      "desc": "Organize scattered knowledge into structures you can call on to understand reality, judge value and act."
     },
     {
       "url": "https://liamamilin.github.io/Foundations-of-System-Blueprint/",
@@ -1420,11 +1484,6 @@
       "url": "https://liamamilin.github.io/AI-Driven-Business-Process-Transformation-and-Automation/",
       "theme": "Business",
       "desc": "Starting from real business processes, see how AI translates into practical workflow transformation and automation."
-    },
-    {
-      "url": "https://liamamilin.github.io/web3book/",
-      "theme": "Web3",
-      "desc": "A structured guide to the core concepts, underlying mechanics and practical applications of Web3 and blockchain."
     }
   ],
   "series": [
@@ -1434,6 +1493,10 @@
         [
           "Thoughts · Personal thinking archive",
           "https://liamamilin.github.io/thoughts/"
+        ],
+        [
+          "Lin · Blog and articles",
+          "https://liamamilin.github.io/IBlogs/"
         ]
       ]
     },
@@ -1600,6 +1663,22 @@
       "name": "Language, self and people",
       "items": [
         [
+          "Narrative Construction",
+          "https://liamamilin.github.io/Narrative_Construction/"
+        ],
+        [
+          "Heritable Cognitive Scaffold",
+          "https://liamamilin.github.io/Heritable-Cognitive-Scaffold/"
+        ],
+        [
+          "Personal Reality Development Scaffold",
+          "https://liamamilin.github.io/Personal-Reality-Development-Scaffold/"
+        ],
+        [
+          "Concepts Need a Place",
+          "https://liamamilin.github.io/language_system/"
+        ],
+        [
           "Language Architecture",
           "https://liamamilin.github.io/Common-Sense/"
         ],
@@ -1685,6 +1764,26 @@
     }
   ],
   "lab": [
+    [
+      "Novel Writing Runtime",
+      "https://github.com/liamamilin/novel_writing",
+      "An AI writing runtime for long-form fiction, connecting style, story bible and character state with planning, drafts, review, version comparison and export."
+    ],
+    [
+      "Accord",
+      "https://github.com/liamamilin/Accord",
+      "A local personal finance tool for recording and querying transactions in Chinese or English, with budgets and web-based charts."
+    ],
+    [
+      "ppmr",
+      "https://github.com/liamamilin/ppmr",
+      "An R package for predictive process monitoring, with a framework and examples connecting historical event logs with running process cases."
+    ],
+    [
+      "DMAR",
+      "https://github.com/liamamilin/DMAR",
+      "An R toolkit for plot titles, annotations, legends and axes, plus handling missingness, correlation and near-zero-variance variables."
+    ],
     [
       "SaaS Grove",
       "https://github.com/liamamilin/Saas-Grove",

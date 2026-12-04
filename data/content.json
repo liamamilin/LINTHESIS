@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "creator-studio",
       "semantic-direction-theater",
       "music-taxonomy",
       "lookbook",
@@ -81,6 +82,64 @@
         "caption": "从适用场景到完整指令 · 实机界面",
         "cta": "了解 Glint"
       }
+    },
+    {
+      "slug": "creator-studio",
+      "stage": "project",
+      "status": "",
+      "platform": "macOS · 本地 Web 工作台",
+      "tech": "JavaScript · Python · FFmpeg · VoxCPM2",
+      "cover": "img/projects/creator-studio.png",
+      "gallery": [
+        "img/projects/creator-studio.png"
+      ],
+      "links": [],
+      "title": "创作小间 · Creator Studio",
+      "sub": "从一种喜欢的表达开始",
+      "kind": "软件 / 视频与音乐创作",
+      "one_liner": "从视频与音乐案例找到喜欢的表达方式，把自己的想法展开成创作方案。",
+      "intro": "创作小间把视频与音乐的表达方式组织成一个可浏览、可填写的创作入口。先看案例和形式说明，再用自己的文字、故事或声音想法建立项目，保存草稿、制作方案与对应作品。动态排版支持在本机制作无声视频或配音视频；其他形式提供各自的方案结构与制作交接材料。",
+      "features": [
+        "31 种表达方式：17 类视频与 14 类音乐，按媒介、分类和关键词探索",
+        "结合实际案例、原创填例与形式说明，帮助选择适合想法的表达",
+        "用可填写的方案组织内容，保存草稿、项目版本与制作包",
+        "在“我的创作”继续编辑项目，并关联实际成品",
+        "动态排版可在本机制作无声或配音视频，保存方案与开始制作分别操作"
+      ],
+      "feature": {
+        "numbers": [
+          [
+            "31",
+            "种表达方式"
+          ],
+          [
+            "17",
+            "类视频"
+          ],
+          [
+            "14",
+            "类音乐"
+          ]
+        ],
+        "problem": "有一个想法，却不一定知道该把它做成什么。动态排版、插画、信息图、独奏或氛围音乐，各有适合表达的内容。创作小间让人先看见可选的形式，再把自己的内容写进去。",
+        "use": [
+          "为一个故事、观点或品牌想法选择合适的视频与音乐形式。",
+          "把零散内容整理成可保存、可继续修改的制作方案。",
+          "在具体项目中对照案例、完善内容，再衔接相应的制作工具。"
+        ]
+      },
+      "related": [
+        [
+          "works",
+          "research2video",
+          "围绕研究与栏目，继续组织文稿、成片与发布。"
+        ],
+        [
+          "works",
+          "music-taxonomy",
+          "对照音乐风格与样曲，探索想要的声音。"
+        ]
+      ]
     },
     {
       "title": "语义方向剧场",
@@ -1403,9 +1462,14 @@
       "desc": "设计、实现、调试、评估和生产化 Agent 系统，不依赖框架抽象，直接理解底层机制。"
     },
     {
-      "url": "https://liamamilin.github.io/vibe-coding-2026/",
-      "theme": "AI 编程",
-      "desc": "用 AI 开发个人工具：从把需求写成 Prompt，到环境搭建、界面、数据库和后端 API。"
+      "url": "https://liamamilin.github.io/Narrative_Construction/",
+      "theme": "叙事与判断",
+      "desc": "从事实、定义与行动剧本的关系出发，识别外部叙事，并练习检验与重构自己的解释。"
+    },
+    {
+      "url": "https://liamamilin.github.io/Heritable-Cognitive-Scaffold/",
+      "theme": "认知与行动",
+      "desc": "把零散知识组织成理解现实、判断价值与采取行动时可以调用的认知结构。"
     },
     {
       "url": "https://liamamilin.github.io/Foundations-of-System-Blueprint/",
@@ -1416,11 +1480,6 @@
       "url": "https://liamamilin.github.io/AI-Driven-Business-Process-Transformation-and-Automation/",
       "theme": "商业实践",
       "desc": "从真实业务流程出发，理解 AI 如何落地为可执行的自动化转型方案。"
-    },
-    {
-      "url": "https://liamamilin.github.io/web3book/",
-      "theme": "Web3",
-      "desc": "系统梳理 Web3 与区块链的核心概念、底层机制与应用实践。"
     }
   ],
   "series": [
@@ -1430,6 +1489,10 @@
         [
           "Thoughts · 思考档案",
           "https://liamamilin.github.io/thoughts/"
+        ],
+        [
+          "Lin · 博客与文章",
+          "https://liamamilin.github.io/IBlogs/"
         ]
       ]
     },
@@ -1596,6 +1659,22 @@
       "name": "语言、自我与人际",
       "items": [
         [
+          "叙事构造",
+          "https://liamamilin.github.io/Narrative_Construction/"
+        ],
+        [
+          "可传承认知脚手架",
+          "https://liamamilin.github.io/Heritable-Cognitive-Scaffold/"
+        ],
+        [
+          "个人现实发展脚手架",
+          "https://liamamilin.github.io/Personal-Reality-Development-Scaffold/"
+        ],
+        [
+          "概念需要位置",
+          "https://liamamilin.github.io/language_system/"
+        ],
+        [
           "Language Architecture",
           "https://liamamilin.github.io/Common-Sense/"
         ],
@@ -1681,6 +1760,26 @@
     }
   ],
   "lab": [
+    [
+      "Novel Writing Runtime",
+      "https://github.com/liamamilin/novel_writing",
+      "面向长篇小说的 AI 创作系统，管理文风、设定与角色状态，串联规划、草稿、审稿、版本比较和导出。"
+    ],
+    [
+      "Accord",
+      "https://github.com/liamamilin/Accord",
+      "本地个人财务工具，通过中英文自然语言记录和查询收支，结合预算管理与 Web 图表查看自己的账目。"
+    ],
+    [
+      "ppmr · 预测性流程监控",
+      "https://github.com/liamamilin/ppmr",
+      "以业务事件日志为基础的 R 工具包，提供流程预测的框架与示例，连接历史执行记录和正在运行的案例。"
+    ],
+    [
+      "DMAR · 数据处理与可视化",
+      "https://github.com/liamamilin/DMAR",
+      "R 数据分析工具包，整理图形标题、注释、图例与坐标轴调整，以及缺失、相关性和低方差变量处理。"
+    ],
     [
       "SaaS Grove",
       "https://github.com/liamamilin/Saas-Grove",
