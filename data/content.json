@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "semantic-direction-theater",
       "music-taxonomy",
       "lookbook",
       "aide",
@@ -80,6 +81,264 @@
         "caption": "从适用场景到完整指令 · 实机界面",
         "cta": "了解 Glint"
       }
+    },
+    {
+      "title": "语义方向剧场",
+      "sub": "35 类语义的互动记忆实验",
+      "one_liner": "把存在、变化、认知与意愿放进可操作的场景，在动画、故事与挑战中比较英语表达。",
+      "intro": "沿 35 个语义小类探索英文表达。选择一个语义方向，在因果舞台观察变化，再通过串联故事和语感挑战比较近义表达的差别。每个小类把词语、场景与认知边界放在一起，帮助从具体经验理解语言。",
+      "features": [
+        "35 个语义小类，覆盖存在、位移、交换、认知、情感和社会互动等领域",
+        "因果舞台、串联故事与语感挑战三种探索方式",
+        "选择英文表达触发动画与朗读，对照中文解释理解差别",
+        "按关键词检索分类，通过对比提示辨认相近概念的边界"
+      ],
+      "slug": "semantic-direction-theater",
+      "kind": "网站 / 互动学习",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/semantic-direction-theater.jpg",
+      "gallery": [
+        "img/projects/semantic-direction-theater.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "打开网站",
+          "url": "https://liamamilin.github.io/semantic-direction-theater/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/semantic-direction-theater"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "semantic-directions",
+          "沿分类图谱继续查找语义方向与表达。"
+        ]
+      ]
+    },
+    {
+      "title": "IELTS Source · 雅思练习室",
+      "sub": "从事实与经历出发的口语、写作练习",
+      "one_liner": "按主题查找口语和写作题，从自己的事实与经历组织答案，再用变式和英文范例校准。",
+      "intro": "围绕有出处与日期说明的雅思考生回忆题组织练习。可以按月份、主题和题型查找题目，使用计时器、草稿、收藏与练习记录。认知练习先呈现具体情境，帮助判断哪些关系会影响答案，再通过改变条件的变式和原创英文范例继续练习。",
+      "features": [
+        "口语 Part 1–3 与写作题库，按月份、主题和题型筛选",
+        "每道收录题标注题源与日期口径，部分图表为独立设计的练习材料",
+        "计时、草稿、收藏与练习记录保存在当前浏览器",
+        "从具体事实推导判断与表达，用变式、自查要点和原创范例校准"
+      ],
+      "note": "可从 GitHub 获取公开版源码，按项目说明在本机打开练习室。",
+      "slug": "ielts-source",
+      "kind": "网站 / 互动学习",
+      "stage": "dev",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/ielts-source.jpg",
+      "gallery": [
+        "img/projects/ielts-source.jpg"
+      ],
+      "links": [
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/IELTS-Source"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "living-ielts",
+          "先练学术英语的输入、结构与表达基本功。"
+        ]
+      ]
+    },
+    {
+      "title": "Language Grove",
+      "sub": "从理解一句话，到写出一篇文章",
+      "one_liner": "沿真实表达问题学习句子、词类、推断与写作，把概念讲解接到互动练习和反馈。",
+      "intro": "以“怎样准确、清楚、有效地传达意思”为核心问题的语言学习系统。12 条路径从完整句子、从句和词类，走向书写规范、选词、推断与实际写作；结合课内练习、测验、间隔复习和写作自查，帮助学习者回到具体表达问题。",
+      "features": [
+        "12 条学习路径，串联句子结构、语法、选词、理解与写作",
+        "概念讲解、原创例句、互动实验与迁移练习",
+        "周测、综合测验与间隔复习，记录具体题目的作答证据",
+        "浏览器本地保存进度与写作草稿，写作自评分与客观题结果分别记录"
+      ],
+      "note": "独立学习项目，以 Abeka Grade 5 Language 的公开课程范围作为核对基准；讲解、例句与互动独立编写。",
+      "slug": "language-grove",
+      "kind": "网站 / 互动学习",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/language-grove.jpg",
+      "gallery": [
+        "img/projects/language-grove.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "打开网站",
+          "url": "https://liamamilin.github.io/Language-Grove/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Language-Grove"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "standing-sentence",
+          "从一个完整句子的判断开始动手学习。"
+        ],
+        [
+          "works",
+          "past-the-words",
+          "继续探索认出单词之后的阅读理解。"
+        ]
+      ]
+    },
+    {
+      "title": "Past the Words · 读过字以后",
+      "sub": "从认出单词，走向理解一段话",
+      "one_liner": "在原创句段中选择、标记、排序与书写，观察自己的阅读判断产生了什么结果。",
+      "intro": "一门从“认识所有单词，为什么仍没读懂”出发的单页阅读课。学习者先对一句话采取行动，页面再回应这次选择；理解了具体区别后才引入术语。课程通过原创句段和诗歌逐步展开，避免用先背定义的方式代替阅读。",
+      "features": [
+        "从具体阅读问题出发，一次推进一个问题",
+        "选择、标记、分类、重排、书写与阅读记录等操作",
+        "根据当前操作给出反馈，掌握区别后继续下一步",
+        "原创文章与诗歌，学习进度保存在当前浏览器"
+      ],
+      "slug": "past-the-words",
+      "kind": "网站 / 互动学习",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/past-the-words.jpg",
+      "gallery": [
+        "img/projects/past-the-words.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "打开网站",
+          "url": "https://liamamilin.github.io/past-the-words/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/past-the-words"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "standing-sentence",
+          "把阅读判断接回句子如何表达完整意思。"
+        ]
+      ]
+    },
+    {
+      "title": "Standing Sentence · 一句怎么站住",
+      "sub": "先做出语法判断，再认识术语",
+      "one_liner": "从“一句话什么时候算说完”开始，比较具体表达，在行动与反馈中建立语法概念。",
+      "intro": "一个围绕句子展开的单页语法工作台。先比较完整表达、只命名事物的词组与尚未说完的话，再引入句子、主语和谓语等概念。后续路径逐步连接从句、词类、句子图解、书写规范与实际写作任务。",
+      "features": [
+        "以完整句子的具体辨认开启学习，而非先记定义",
+        "针对当前选择给出反馈，判断清楚后再进入下一步",
+        "逐步探索句子与从句、词类、成分和书写规范",
+        "从段落、书信到提纲等写作任务，本地保存进度并支持继续学习"
+      ],
+      "slug": "standing-sentence",
+      "kind": "网站 / 互动学习",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/standing-sentence.jpg",
+      "gallery": [
+        "img/projects/standing-sentence.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "打开网站",
+          "url": "https://liamamilin.github.io/standing-sentence/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/standing-sentence"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "language-grove",
+          "查看从句子到写作的整体学习路径。"
+        ]
+      ]
+    },
+    {
+      "title": "活体雅思 · Living IELTS",
+      "sub": "学术英语的输入与表达基本功",
+      "one_liner": "通过同义转述、长句拆解、逻辑与图表实验，积累能理解、能跟读、能调用的学术英语。",
+      "intro": "三层、十阶的雅思学术英语学习工作台。从转述、连读、长句和段落推进，逐步走向词族、克制表达、母题语料、多视角思辨与图表语言。配合可检索语料库、收藏播放列表和逐句跟读，把学术表达放回具体结构与情境。",
+      "features": [
+        "三层十阶，覆盖输入解码、思辨语料与综合表达",
+        "同义转述、长句骨架、指代链与图表等互动实验",
+        "全书语料检索与收藏列表，可按学习卡点直达相关章节",
+        "逐句跟读、高亮与重复停顿，支持英美口音和语速切换"
+      ],
+      "slug": "living-ielts",
+      "kind": "网站 / 互动学习",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/living-ielts.jpg",
+      "gallery": [
+        "img/projects/living-ielts.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "打开网站",
+          "url": "https://liamamilin.github.io/Living-IELTS/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Living-IELTS"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "living-english-a1-b2",
+          "回到句子、时态与从句的基础表达。"
+        ],
+        [
+          "works",
+          "living-english-c1-c2",
+          "继续探索语域、信息重心与修辞。"
+        ],
+        [
+          "works",
+          "ielts-source",
+          "把积累的表达用到具体口语与写作题目。"
+        ]
+      ]
     },
     {
       "title": "活体英语 · Living English",

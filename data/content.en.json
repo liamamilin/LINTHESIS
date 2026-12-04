@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "semantic-direction-theater",
       "music-taxonomy",
       "lookbook",
       "aide",
@@ -80,6 +81,264 @@
         "caption": "From the right context to a complete instruction · actual interface",
         "cta": "Explore Glint"
       }
+    },
+    {
+      "title": "Semantic Direction Theater",
+      "sub": "Interactive scenes for 35 semantic categories",
+      "one_liner": "Explore existence, change, cognition and intention through animated scenes, stories and English expression challenges.",
+      "intro": "An interactive theater organized around 35 semantic categories. Choose a direction, observe a causal scene, then compare expressions through connected stories and usage challenges. Each category places vocabulary alongside concrete situations and conceptual distinctions.",
+      "features": [
+        "35 semantic categories spanning existence, motion, exchange, cognition, emotion and social interaction",
+        "Causal scenes, connected stories and usage challenges",
+        "Select English expressions to trigger animation and speech, alongside Chinese explanations",
+        "Search categories and compare the boundaries between related concepts"
+      ],
+      "slug": "semantic-direction-theater",
+      "kind": "Website / Interactive learning",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/semantic-direction-theater.jpg",
+      "gallery": [
+        "img/projects/semantic-direction-theater.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Visit website",
+          "url": "https://liamamilin.github.io/semantic-direction-theater/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/semantic-direction-theater"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "semantic-directions",
+          "Explore semantic directions and expressions in the companion taxonomy."
+        ]
+      ]
+    },
+    {
+      "title": "IELTS Source",
+      "sub": "Speaking and writing grounded in facts and experience",
+      "one_liner": "Find speaking and writing prompts by topic, build your own answer, then compare variations and original English examples.",
+      "intro": "A practice room organized around candidate-recalled IELTS prompts with source and date notes. Filter by month, topic and task type, and use a timer, drafts, bookmarks and practice history. Cognitive exercises begin with concrete situations, identify the relationships that affect an answer, and introduce changed conditions and original examples for comparison.",
+      "features": [
+        "Speaking Parts 1–3 and writing prompts, filtered by month, topic and task type",
+        "Source and date notes, with independently designed practice charts for some recalled topics",
+        "Browser-local timers, drafts, bookmarks and practice history",
+        "Concrete situations, variations and self-check points connect reasoning with English expression"
+      ],
+      "note": "Get the public source on GitHub and follow the project instructions to run the practice room locally.",
+      "slug": "ielts-source",
+      "kind": "Website / Interactive learning",
+      "stage": "dev",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/ielts-source.jpg",
+      "gallery": [
+        "img/projects/ielts-source.jpg"
+      ],
+      "links": [
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/IELTS-Source"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "living-ielts",
+          "Build academic language foundations before working through prompts."
+        ]
+      ]
+    },
+    {
+      "title": "Language Grove",
+      "sub": "From understanding a sentence to writing a whole piece",
+      "one_liner": "Follow real communication questions through sentences, grammar, inference and writing, with interactive practice and feedback.",
+      "intro": "A Chinese-language learning system built around one question: how can I communicate what I mean accurately, clearly and effectively? Twelve paths connect sentence foundations, clauses and word classes with mechanics, diction, inference and real writing. Lessons combine original examples, interactive practice, assessments and review.",
+      "features": [
+        "12 learning paths covering sentence structure, grammar, diction, comprehension and writing",
+        "Concept-first explanations, original examples, mini-labs and transfer tasks",
+        "Weekly and cumulative assessments, with item-level evidence and spaced review",
+        "Browser-local progress and writing drafts; writing self-assessment stays separate from objectively scored answers"
+      ],
+      "note": "An independent project using the public Abeka Grade 5 Language scope as a coverage reference. Explanations, examples and interactions are independently authored.",
+      "slug": "language-grove",
+      "kind": "Website / Interactive learning",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/language-grove.jpg",
+      "gallery": [
+        "img/projects/language-grove.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Visit website",
+          "url": "https://liamamilin.github.io/Language-Grove/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Language-Grove"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "standing-sentence",
+          "Start with a concrete judgment about a complete sentence."
+        ],
+        [
+          "works",
+          "past-the-words",
+          "Explore reading comprehension beyond recognizing words."
+        ]
+      ]
+    },
+    {
+      "title": "Past the Words",
+      "sub": "Beyond recognizing every word",
+      "one_liner": "Choose, mark, sort, reorder and write on original passages, then see what your reading decision actually did.",
+      "intro": "A single-page reading course that begins with a question: why can every word be familiar while the passage remains misunderstood? Learners act on a line and receive feedback on that action. The formal term arrives after the distinction becomes clear, with original passages and poems supporting each trail.",
+      "features": [
+        "One concrete reading question at a time",
+        "Choosing, marking, sorting, reordering, writing and reading-log activities",
+        "Action-specific feedback before the next step opens",
+        "Original passages and poems, with browser-local progress"
+      ],
+      "slug": "past-the-words",
+      "kind": "Website / Interactive learning",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/past-the-words.jpg",
+      "gallery": [
+        "img/projects/past-the-words.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Visit website",
+          "url": "https://liamamilin.github.io/past-the-words/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/past-the-words"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "standing-sentence",
+          "Connect reading judgments with how sentences express complete thoughts."
+        ]
+      ]
+    },
+    {
+      "title": "Standing Sentence",
+      "sub": "Make the distinction before taking the name",
+      "one_liner": "Start with when a sentence has finished saying something, compare concrete expressions, and build grammar through action and feedback.",
+      "intro": "A single-page grammar workbench that begins with a complete sentence. Compare expressions that say what happened, only name a thing or leave the listener waiting. Sentence, subject and predicate come after that distinction. Later trails connect clauses, word classes, diagramming, mechanics and writing.",
+      "features": [
+        "Begin with concrete judgments about complete sentences",
+        "Feedback answers the current action before the next step opens",
+        "Trails through clauses, word classes, sentence roles and mechanics",
+        "Writing tasks and browser-local progress with a named resume point"
+      ],
+      "slug": "standing-sentence",
+      "kind": "Website / Interactive learning",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/standing-sentence.jpg",
+      "gallery": [
+        "img/projects/standing-sentence.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Visit website",
+          "url": "https://liamamilin.github.io/standing-sentence/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/standing-sentence"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "language-grove",
+          "Browse the wider learning paths from sentences to writing."
+        ]
+      ]
+    },
+    {
+      "title": "Living IELTS",
+      "sub": "Academic language foundations through interactive input",
+      "one_liner": "Explore paraphrase, sentence structure, reasoning and visual data, supported by searchable expressions and shadow-reading.",
+      "intro": "A three-layer, ten-stage IELTS Academic learning workbench. It connects paraphrase, connected speech, long sentences and paragraph flow with word families, hedging, topic vocabulary, multiple perspectives and visual language. A lexical vault, starred playlist and sentence-by-sentence shadow-reading keep expressions connected to their structure and context.",
+      "features": [
+        "Ten stages covering decoding, reasoning, vocabulary and synthesis",
+        "Interactive explorations of paraphrase, sentence structure, reference chains and visual data",
+        "Searchable expressions, a starred playlist and entry points by learning difficulty",
+        "Sentence highlighting, repeat pauses, UK/US speech and speed controls"
+      ],
+      "slug": "living-ielts",
+      "kind": "Website / Interactive learning",
+      "stage": "live",
+      "status": "",
+      "platform": "Web",
+      "tech": "HTML · CSS · JavaScript",
+      "cover": "img/projects/living-ielts.jpg",
+      "gallery": [
+        "img/projects/living-ielts.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "Visit website",
+          "url": "https://liamamilin.github.io/Living-IELTS/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Living-IELTS"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "living-english-a1-b2",
+          "Revisit sentence, tense and clause foundations."
+        ],
+        [
+          "works",
+          "living-english-c1-c2",
+          "Explore register, information focus and rhetoric."
+        ],
+        [
+          "works",
+          "ielts-source",
+          "Use these expressions with concrete speaking and writing prompts."
+        ]
+      ]
     },
     {
       "title": "Living English · Vol. I",
