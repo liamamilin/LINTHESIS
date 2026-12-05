@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "harness-notes",
       "creator-studio",
       "semantic-direction-theater",
       "music-taxonomy",
@@ -82,6 +83,59 @@
         "caption": "From the right context to a complete instruction · actual interface",
         "cta": "Explore Glint"
       }
+    },
+    {
+      "slug": "harness-notes",
+      "stage": "project",
+      "status": "",
+      "platform": "macOS 15+",
+      "tech": "Swift · SwiftUI · AppKit · SQLite · NaturalLanguage",
+      "cover": "img/projects/harness-notes.jpg",
+      "gallery": [
+        "img/projects/harness-notes.jpg",
+        "img/projects/harness-notes-search.jpg"
+      ],
+      "links": [
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/harness-notes"
+        }
+      ],
+      "cta": "explore",
+      "title": "HarnessNotes",
+      "sub": "Capture freely. Organize on demand.",
+      "kind": "Software / macOS notes workspace",
+      "one_liner": "Turn scattered thoughts into notes you can keep building on: capture, retrieve and organize, then decide what to change.",
+      "intro": "A native, local-first macOS workspace for notes and AI-assisted writing. Capture thoughts as a stream, retrieve them with keyword and semantic search, and build source-linked outlines, timelines, comparison tables or card views around a question. AI can organize related entries and propose revisions; protected notes use block-by-block review and recoverable version history.",
+      "features": [
+        "Native Markdown editing, multiple tabs, bookmark groups and a quick-capture panel",
+        "Hybrid keyword and semantic search across notes and captured entries",
+        "Source-linked outlines, timelines, comparisons and card views, adjustable with natural-language feedback",
+        "AI organization of captured thoughts, reflection prompts and proposed note revisions",
+        "Accept, reject or edit individual proposed changes to protected notes, with version history and restore",
+        "Local plain-text storage, Markdown import/export and a choice of local or cloud models"
+      ],
+      "feature": {
+        "problem": "Useful thoughts are often scattered across notes written at different times. Using them means finding, comparing and organizing them again. HarnessNotes connects captured entries, sources, AI views and lasting notes so that writing can build on what is already there.",
+        "use": [
+          "Capture thoughts while reading, learning or working, then retrieve them around a question.",
+          "Organize scattered entries into a source-linked view for comparison and further thinking.",
+          "Work with AI on a lasting note while deciding which individual changes to accept."
+        ]
+      },
+      "related": [
+        [
+          "works",
+          "glint",
+          "Find a useful thinking structure for the task, then accumulate the results as notes."
+        ],
+        [
+          "works",
+          "personalspace",
+          "Find and organize existing files, reference material and personal tasks."
+        ]
+      ]
     },
     {
       "slug": "creator-studio",

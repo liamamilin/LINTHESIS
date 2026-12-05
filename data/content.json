@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "harness-notes",
       "creator-studio",
       "semantic-direction-theater",
       "music-taxonomy",
@@ -82,6 +83,59 @@
         "caption": "从适用场景到完整指令 · 实机界面",
         "cta": "了解 Glint"
       }
+    },
+    {
+      "slug": "harness-notes",
+      "stage": "project",
+      "status": "",
+      "platform": "macOS 15+",
+      "tech": "Swift · SwiftUI · AppKit · SQLite · NaturalLanguage",
+      "cover": "img/projects/harness-notes.jpg",
+      "gallery": [
+        "img/projects/harness-notes.jpg",
+        "img/projects/harness-notes-search.jpg"
+      ],
+      "links": [
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/harness-notes"
+        }
+      ],
+      "cta": "explore",
+      "title": "HarnessNotes",
+      "sub": "随手记录，按需整理",
+      "kind": "软件 / macOS 笔记工作台",
+      "one_liner": "让零散想法成为可以继续写下去的笔记：记录、找回、组织，再由你决定如何修改。",
+      "intro": "一款原生 macOS、本地优先的 AI 笔记工作台。用随记捕捉想法，通过关键词与语义检索找回内容，再围绕当前问题生成带来源的大纲、时间线、对比表或卡片视图。AI 可以整理相关记录、提出思考提醒与修改建议；正式笔记通过逐块审阅接受修改，并保留可恢复的版本历史。",
+      "features": [
+        "原生 Markdown 编辑、多标签与书签分组，支持快捷浮窗记录想法",
+        "关键词与语义混合检索，从当前问题找回相关笔记和随记",
+        "按需生成带来源的大纲、时间线、对比表与卡片视图，并用自然语言调整",
+        "AI 整理随记主题、提示思考变化，为相关笔记提出修改建议",
+        "受保护笔记支持逐块接受、拒绝或编辑修改建议，结合版本历史恢复内容",
+        "本地纯文本存储与 Markdown 导入导出，可选择本地或云端模型"
+      ],
+      "feature": {
+        "problem": "想法散落在不同时间写下的记录里。真正需要它们时，往往还要重新查找、对照和整理。HarnessNotes 将随记、来源、AI 视图和正式笔记连在一起，让写作能沿着已有积累继续。",
+        "use": [
+          "随手捕捉阅读、学习或工作中产生的想法，再按问题找回。",
+          "把分散记录组织成一个带来源的主题视图，继续对照、追问与修订。",
+          "围绕正式笔记与 AI 协作，逐块决定接受哪些修改。"
+        ]
+      },
+      "related": [
+        [
+          "works",
+          "glint",
+          "为当前问题找到合适的思考结构，再把成果积累为笔记。"
+        ],
+        [
+          "works",
+          "personalspace",
+          "继续整理和查找已有文件、资料与个人事务。"
+        ]
+      ]
     },
     {
       "slug": "creator-studio",
