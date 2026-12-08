@@ -13,6 +13,7 @@
     "lead": "glint",
     "secondary": [
       "harness-notes",
+      "cognitoys",
       "creator-studio",
       "semantic-direction-theater",
       "music-taxonomy",
@@ -134,6 +135,42 @@
           "works",
           "personalspace",
           "Find and organize existing files, reference material and personal tasks."
+        ]
+      ]
+    },
+    {
+      "slug": "cognitoys",
+      "stage": "project",
+      "status": "",
+      "tech": "React · TypeScript · Node.js · SQLite",
+      "cover": "img/projects/cognitoys.jpg",
+      "gallery": [
+        "img/projects/cognitoys.jpg",
+        "img/projects/cognitoys-challenge.jpg"
+      ],
+      "links": [],
+      "title": "CogniToys",
+      "sub": "Explore a concept, then try it in a new context",
+      "kind": "Software / Interactive learning",
+      "platform": "Local web workspace",
+      "one_liner": "Turn hard-to-grasp concepts into interactive models you can manipulate, compare and apply to new situations.",
+      "intro": "CogniToys is a local-first learning workspace. Start with a confusing sentence or a distinction you struggle to make. Change a spatial relationship, move along a timeline or compare examples in a matrix before opening the formal terms and examples. In one built-in toy, dragging an object lets you compare on, over and above before applying the distinction in a new situation.",
+      "features": [
+        "Drag objects, switch conditions and adjust variables to explore concepts in language, mathematics and computing.",
+        "Apply the same distinction in a new context and get feedback on the configuration you submit.",
+        "Generate toys from your own questions and search saved cards by concept or domain.",
+        "Review practice history and find related cards that share an underlying mechanism."
+      ],
+      "related": [
+        [
+          "works",
+          "semantic-direction-theater",
+          "Compare nuances of English expressions through animated scenes."
+        ],
+        [
+          "works",
+          "standing-sentence",
+          "Use concrete judgments and feedback to see what makes a sentence complete."
         ]
       ]
     },

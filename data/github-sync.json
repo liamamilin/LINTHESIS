@@ -2,7 +2,10 @@
   "owner": "liamamilin",
   "publish_repository": "liamamilin/LINTHESIS",
   "since": "2026-11-22",
-  "exclude": ["LINTHESIS"],
+  "exclude": [
+    "LINTHESIS",
+    "CogniToys"
+  ],
   "overrides": {
     "lexilens": {
       "name": "LexiLens · 英语词汇生长花园",

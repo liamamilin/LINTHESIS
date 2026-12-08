@@ -13,6 +13,7 @@
     "lead": "glint",
     "secondary": [
       "harness-notes",
+      "cognitoys",
       "creator-studio",
       "semantic-direction-theater",
       "music-taxonomy",
@@ -134,6 +135,42 @@
           "works",
           "personalspace",
           "继续整理和查找已有文件、资料与个人事务。"
+        ]
+      ]
+    },
+    {
+      "slug": "cognitoys",
+      "stage": "project",
+      "status": "",
+      "tech": "React · TypeScript · Node.js · SQLite",
+      "cover": "img/projects/cognitoys.jpg",
+      "gallery": [
+        "img/projects/cognitoys.jpg",
+        "img/projects/cognitoys-challenge.jpg"
+      ],
+      "links": [],
+      "title": "CogniToys · 认知玩具",
+      "sub": "动手理解，换个情境再试",
+      "kind": "软件 / 互动学习",
+      "platform": "本地 Web 工作台",
+      "one_liner": "把难懂的概念变成可以拖动、切换和比较的互动玩具，再用新情境练习判断。",
+      "intro": "CogniToys 是一个本地优先的学习工作台。从一句看不懂的话或一个难以区分的概念出发，先操作空间图、时间轴或对比矩阵，观察改变条件后会发生什么，再展开正式术语和例句。比如拖动一个物体，比较 on、over 和 above，随后把同样的判断用到新的情境。",
+      "features": [
+        "用拖动、切换和调节变量探索语言、数学与计算机等领域的概念。",
+        "通过迁移挑战在新情境里应用同一个判断，提交操作后查看反馈。",
+        "从自己的问题生成新玩具，按概念或领域搜索已保存的卡片。",
+        "在认知档案中查看练习记录，以及按共同机制关联的其他卡片。"
+      ],
+      "related": [
+        [
+          "works",
+          "semantic-direction-theater",
+          "通过动画和场景继续比较英语表达的语义差别。"
+        ],
+        [
+          "works",
+          "standing-sentence",
+          "从具体的判断和反馈出发，理解一句话怎样表达完整意思。"
         ]
       ]
     },
