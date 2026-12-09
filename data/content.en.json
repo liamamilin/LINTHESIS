@@ -148,7 +148,13 @@
         "img/projects/cognitoys.jpg",
         "img/projects/cognitoys-challenge.jpg"
       ],
-      "links": [],
+      "links": [
+        {
+          "kind": "source",
+          "label": "GitHub source",
+          "url": "https://github.com/liamamilin/CogniToys"
+        }
+      ],
       "title": "CogniToys",
       "sub": "Explore a concept, then try it in a new context",
       "kind": "Software / Interactive learning",
@@ -172,7 +178,8 @@
           "standing-sentence",
           "Use concrete judgments and feedback to see what makes a sentence complete."
         ]
-      ]
+      ],
+      "cta": "explore"
     },
     {
       "slug": "creator-studio",

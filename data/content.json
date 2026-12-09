@@ -148,7 +148,13 @@
         "img/projects/cognitoys.jpg",
         "img/projects/cognitoys-challenge.jpg"
       ],
-      "links": [],
+      "links": [
+        {
+          "kind": "source",
+          "label": "GitHub 源码",
+          "url": "https://github.com/liamamilin/CogniToys"
+        }
+      ],
       "title": "CogniToys · 认知玩具",
       "sub": "动手理解，换个情境再试",
       "kind": "软件 / 互动学习",
@@ -172,7 +178,8 @@
           "standing-sentence",
           "从具体的判断和反馈出发，理解一句话怎样表达完整意思。"
         ]
-      ]
+      ],
+      "cta": "explore"
     },
     {
       "slug": "creator-studio",
