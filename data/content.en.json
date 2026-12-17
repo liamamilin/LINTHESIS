@@ -39,6 +39,7 @@
         "Local hybrid retrieval and reranking draw on Cognitive Language Engineering and several taxonomy libraries",
         "Browse ambient cognitive seeds, skip or hide cards, or expand them for reading",
         "Fill variables in place, copy content or open it in an AI tool",
+        "Cards for second-order tooling, benchmark gap diagnosis and structural analogy help plan toolchains, diagnose gaps and adapt solutions",
         "A local console manages shelves, content supply, usage feedback and discovery settings"
       ],
       "related": [
@@ -110,12 +111,12 @@
       "one_liner": "Turn scattered thoughts into notes you can keep building on: capture, retrieve and organize, then decide what to change.",
       "intro": "A native, local-first macOS workspace for notes and AI-assisted writing. Capture thoughts as a stream, retrieve them with keyword and semantic search, and build source-linked outlines, timelines, comparison tables or card views around a question. AI can organize related entries and propose revisions; protected notes use block-by-block review and recoverable version history.",
       "features": [
-        "Native Markdown editing, multiple tabs, bookmark groups and a quick-capture panel",
-        "Hybrid keyword and semantic search across notes and captured entries",
+        "Switch between visual editing and Markdown source, and capture thoughts in a floating panel with on-device speech transcription",
+        "Search notes and captured entries by keyword in the command palette, and find related entries with semantic search. Consent is required for cloud embeddings",
         "Source-linked outlines, timelines, comparisons and card views, adjustable with natural-language feedback",
         "AI organization of captured thoughts, reflection prompts and proposed note revisions",
         "Accept, reject or edit individual proposed changes to protected notes, with version history and restore",
-        "Local plain-text storage, Markdown import/export and a choice of local or cloud models"
+        "Keep notes as plain text in a local Vault, import Markdown in bulk, export notes and switch Vaults"
       ],
       "feature": {
         "problem": "Useful thoughts are often scattered across notes written at different times. Using them means finding, comparing and organizing them again. HarnessNotes connects captured entries, sources, AI views and lasting notes so that writing can build on what is already there.",
@@ -1863,6 +1864,11 @@
   ],
   "lab": [
     [
+      "Gallery Taxonomy · Python Operation Gallery",
+      "https://liamamilin.github.io/Gallery-for-te/",
+      "Browse concrete Python operations and code examples by topic, from data processing and model APIs to RAG and agent workflows."
+    ],
+    [
       "Novel Writing Runtime",
       "https://github.com/liamamilin/novel_writing",
       "An AI writing runtime for long-form fiction, connecting style, story bible and character state with planning, drafts, review, version comparison and export."
@@ -1895,7 +1901,7 @@
     [
       "Skills",
       "https://liamamilin.github.io/skills/",
-      "A personal library of reusable Skills and examples for mnemonic encoding, music-video creation and independent judgment."
+      "A personal library of reusable Skills and examples for generating operation galleries, independent judgment, mnemonic encoding and music-video creation."
     ],
     [
       "COP Studio",

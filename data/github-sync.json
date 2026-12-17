@@ -10,6 +10,11 @@
       "name": "LexiLens · 英语词汇生长花园",
       "zh": "用可讨论对象、词簇和互动玩具探索英语词汇，建立大词与小词之间的联系。",
       "en": "Explore English vocabulary through referents, word clusters and interactive toys, connecting broad concepts with specific words."
+    },
+    "disposable-software-house": {
+      "name": "Disposable Software House",
+      "zh": "为具体任务制作的小应用集合，首个应用是 LLM 与 Agent 课程的课前问卷。",
+      "en": "Small apps built for specific tasks, starting with a precourse survey for an LLM and agent course."
     }
   }
 }
