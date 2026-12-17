@@ -13,19 +13,8 @@
     "lead": "glint",
     "secondary": [
       "harness-notes",
-      "cognitoys",
-      "creator-studio",
-      "semantic-direction-theater",
-      "music-taxonomy",
-      "lookbook",
-      "aide",
-      "research2video",
-      "radar",
-      "personalspace",
-      "discovery-taxonomy"
-    ],
-    "lab_count": 3,
-    "writing_count": 4
+      "cognitoys"
+    ]
   },
   "projects": [
     {
@@ -75,14 +64,8 @@
       ],
       "home_feature": {
         "headline": "让零散的念头，长出可执行的结构。",
-        "desc": "一句“这个方案靠谱吗”，可以从检验假设、寻找反例和设计验证开始。Glint 在你工作的地方，递来合适的思考结构。",
-        "steps": [
-          "说出一个念头",
-          "选择思考方法",
-          "补齐结构，交给 AI"
-        ],
+        "desc": "问“这个方案靠谱吗”时，Glint 会帮你选一个思考方法，补齐假设和验证步骤，再交给 AI。",
         "image": "img/projects/glint-card-detail-20261128.jpg",
-        "caption": "从适用场景到完整指令 · 实机界面",
         "cta": "了解 Glint"
       }
     },

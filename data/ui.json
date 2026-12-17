@@ -13,9 +13,6 @@
     "home_label": "LINTHESIS 首页",
     "nav_label": "主导航",
     "h_works": "Works 作品",
-    "h_books": "Books 书籍",
-    "h_writing": "Writing 在线长篇写作",
-    "h_lab": "Lab 实验室",
     "view_all": "查看全部 →",
     "works_h": "Works 作品",
     "works_p": "我创造的软件、工具和网站。每一项都有自己的介绍、截图和访问入口。",
@@ -101,30 +98,18 @@
     "kick_book": "BOOK / 出版",
     "kick_guide": "BOOK / GUIDE",
     "gh": "GitHub ↗",
-    "hero_tags": true,
     "online": "电子书",
     "footer_extra": "A LINTHESIS Project",
     "title_book": "《{t}》",
-    "hero_stage": [
-      "01 / Thought 思考",
-      "02 / Structure 结构",
-      "03 / Form 创造"
-    ],
-    "hero_cta": [
-      [
-        "works/glint/",
-        "了解 Glint"
-      ],
-      [
-        "about/",
-        "关于我"
-      ]
-    ],
-    "h_selected": "精选 Selected",
+    "home_intro": "我是米霖（Liam）。我做 AI 软件和学习工具，也写关于数据分析与 AI 工程的书和文章。",
+    "home_works": "思考、写作与学习",
+    "home_reading": "书籍与文章",
+    "home_books": "书籍",
+    "home_books_desc": "R、统计分析与 AI 工程的书和教程",
+    "home_writing": "文章",
+    "home_writing_desc": "关于认知、软件架构与 AI 的长篇专题",
     "all_works": "全部作品 →",
-    "more_works": "其他作品",
     "open_project": "查看项目 →",
-    "books_count": "{n} 本在线电子书 →",
     "f_what": "这是什么",
     "f_problem": "解决什么问题",
     "f_see": "你能看到什么",
@@ -168,9 +153,6 @@
     "home_label": "LINTHESIS home",
     "nav_label": "Main navigation",
     "h_works": "Works",
-    "h_books": "Books",
-    "h_writing": "Writing: long-form online",
-    "h_lab": "Lab",
     "view_all": "View all →",
     "works_h": "Works",
     "works_p": "Software, tools and websites I have made. Each has its own write-up, screenshots and links.",
@@ -256,30 +238,18 @@
     "kick_book": "BOOK / PUBLISHED",
     "kick_guide": "BOOK / GUIDE",
     "gh": "GitHub ↗",
-    "hero_tags": true,
     "online": "Online book",
     "footer_extra": "A LINTHESIS Project",
     "title_book": "{t}",
-    "hero_stage": [
-      "01 / Thought",
-      "02 / Structure",
-      "03 / Form"
-    ],
-    "hero_cta": [
-      [
-        "works/glint/",
-        "Explore Glint"
-      ],
-      [
-        "about/",
-        "About me"
-      ]
-    ],
-    "h_selected": "Selected work",
+    "home_intro": "I’m Liam (Mi Lin). I build AI software and learning tools, and write about data analysis and AI engineering.",
+    "home_works": "Thinking, writing and learning",
+    "home_reading": "Books and essays",
+    "home_books": "Books",
+    "home_books_desc": "Books and guides on R, statistics and AI engineering",
+    "home_writing": "Essays",
+    "home_writing_desc": "Long-form writing on cognition, software architecture and AI",
     "all_works": "All works →",
-    "more_works": "More work",
     "open_project": "View project →",
-    "books_count": "{n} online books →",
     "f_what": "What it is",
     "f_problem": "The problem",
     "f_see": "What you can see",

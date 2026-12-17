@@ -134,7 +134,8 @@ def card(href, img, title, meta, kind="shot"):
 
 def sec(n, title, link=None, text=None):
     a = f'<a href="{link}">{text or T["view_all"]}</a>' if link else ""
-    return f'<div class="sec-h"><span class="n">{n}</span><h2>{title}</h2>{a}</div>'
+    number = f'<span class="n">{n}</span>' if n else ""
+    return f'<div class="sec-h">{number}<h2>{title}</h2>{a}</div>'
 
 
 def fill(s, depth):
@@ -152,16 +153,6 @@ def project_cards(depth):
         for p in C["projects"])
 
 
-def book_cards(depth, ebooks=True):
-    lb = lbase(depth)
-    out = ""
-    for b in C["print_books"]:
-        out += card(f'{lb}books/{b["slug"]}/', b["cover"], bt(b["title"]), f'{b["publisher"]} · {b["year"]}', "book")
-    for b in C["ebooks"] if ebooks else []:
-        out += card(f'{lb}books/{b["slug"]}/', b["cover"], bt(b["title"]), T["online"])
-    return out
-
-
 def series_html():
     nav = '<div class="series-nav">' + "".join(
         f'<a href="#series-{i}">{e(s["name"])}<i>{len(s["items"])}</i></a>'
@@ -173,17 +164,17 @@ def series_html():
     return f'{nav}<div class="series">{cols}</div>'
 
 
-def featured_html(limit=None, lb=""):
+def featured_html():
     titles = {u: n for s in C["series"] for n, u in s["items"]}
     return '<div class="reads">' + "".join(
         f'<a href="{x["url"]}"><span class="theme"><i>{n:02d}</i>{e(x["theme"])}</span><b>{e(titles[x["url"]])}</b>'
         f'<em>{e(x["desc"])}</em><span class="go">{T["read"]}</span></a>'
-        for n, x in enumerate(C["writing_featured"][:limit], 1)) + "</div>"
+        for n, x in enumerate(C["writing_featured"], 1)) + "</div>"
 
 
-def lab_rows(limit=None):
+def lab_rows():
     rows = []
-    for n, u, d in C["lab"][:limit]:
+    for n, u, d in C["lab"]:
         is_gh = urlparse(u).hostname == "github.com"
         tag = "GitHub" if is_gh else "Web"
         btn = T["lab_source"] if is_gh else T["lab_visit"]
@@ -211,30 +202,25 @@ def project(slug):
 
 
 def home_works():
-    """Selected work: one lead project, supporting projects, then a text list."""
+    """Show one lead project and a small set of supporting projects."""
     h = C["home"]
     lead, second = project(h["lead"]), [project(s) for s in h["secondary"]]
-    rest = [p for p in C["projects"] if p["slug"] not in [h["lead"], *h["secondary"]]]
     nums = "".join(f'<div><b>{e(n)}</b><span>{e(t)}</span></div>' for n, t in lead.get("feature", {}).get("numbers", []))
     lead_html = (f'<a class="lead-card" href="works/{lead["slug"]}/"><div class="lead-shot"><img src="{abase(0)}{lead["cover"]}" alt="{e(lead["title"])}"></div>'
                  f'<div class="lead-info"><div><p class="kicker">{e(lead["kind"])}</p><h3>{e(lead["title"])}<span>{e(lead["sub"])}</span></h3></div>'
                  f'<p>{e(lead["one_liner"])}</p><div class="nums">{nums}</div><span class="go">{T["open_project"]}</span></div></a>')
     if spotlight := lead.get("home_feature"):
-        steps = "".join(f'<li>{e(step)}</li>' for step in spotlight["steps"])
         lead_html = (f'<a class="lead-card spotlight" href="works/{lead["slug"]}/">'
-                     f'<div class="spotlight-story"><p class="kicker">{e(lead["kind"])}</p><h3>{e(lead["title"])}</h3>'
+                     f'<div class="spotlight-story"><h3>{e(lead["title"])}</h3>'
                      f'<p class="spotlight-headline">{e(spotlight["headline"])}</p><p class="spotlight-desc">{e(spotlight["desc"])}</p>'
-                     f'<ol class="spotlight-steps">{steps}</ol><span class="spotlight-go">{e(spotlight["cta"])}</span></div>'
-                     f'<figure class="spotlight-media">{img(spotlight["image"], lead["title"], abase(0))}'
-                     f'<figcaption>{e(spotlight["caption"])}</figcaption></figure></a>')
+                     f'<span class="spotlight-go">{e(spotlight["cta"])}</span></div>'
+                     f'<div class="spotlight-media">{img(spotlight["image"], lead["title"] + " " + T["shot_alt"], abase(0), lazy=False)}</div></a>')
     sec_html = "".join(
-        f'<a class="card wide" href="works/{p["slug"]}/"><div class="tile"><img src="{abase(0)}{p["cover"]}" alt="" loading="lazy"></div>'
-        f'<div class="cap"><b>{e(p["title"])} · {e(p["sub"])}</b><span>{e(p["kind"])}</span><em>{e(p["one_liner"])}</em></div></a>'
+        f'<a class="card wide" href="works/{p["slug"]}/"><div class="tile">{img(p["cover"], "", abase(0))}</div>'
+        f'<div class="cap"><b>{e(p["title"])}</b><em>{e(p["one_liner"])}</em></div></a>'
         for p in second)
-    more = " · ".join(f'<a href="works/{p["slug"]}/">{e(p["title"])}</a>' for p in rest)
-    return (f'<section class="block roomy">{sec("01", T["h_selected"], "works/", T["all_works"])}{lead_html}'
-            f'<div class="grid two">{sec_html}</div>'
-            f'<p class="more"><span>{T["more_works"]}</span> {more} <a class="all" href="works/">{T["all_works"]}</a></p></section>')
+    return (f'<section class="home-works">{sec(None, T["home_works"], "works/", T["all_works"])}{lead_html}'
+            f'<div class="grid two">{sec_html}</div></section>')
 
 
 def related_html(items):
@@ -318,28 +304,20 @@ def project_detail(p, ab):
 
 
 def generate():
-    tl = S["tagline_zh"]
-    zh_p = f'<p class="zh">{tl}</p>' if tl else ""
-    stage = "".join(f"<span>{'<i></i>' if i == 0 else ''}{e(s)}</span>" for i, s in enumerate(T["hero_stage"]))
-    ctas = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{h}">{e(t)}</a>' for i, (h, t) in enumerate(T["hero_cta"]))
+    tagline = S["tagline_zh"] or S["tagline_en"]
     home = f"""
 <section class="hero">
-<div class="stage">{stage}</div>
-<h1>{S["tagline_en"]}</h1>
-{zh_p}
-<div class="hero-foot"><p class="lead">{S["intro"]}</p><div class="btns">{ctas}</div></div>
+<h1>{e(tagline)}</h1>
+<p class="lead">{e(T["home_intro"])}</p>
 </section>
 {home_works()}
-<section class="block roomy">{sec("02", T["h_books"], "books/")}
-<div class="grid four">{book_cards(0, ebooks=False)}</div>
-<p class="more"><a href="books/">{T["books_count"].format(n=len(C["ebooks"]))}</a></p></section>
-<section class="block roomy">{sec("03", T["h_writing"], "writing/")}
-{featured_html(C["home"]["writing_count"])}
-<div class="more"><a href="writing/">{T["view_all"]}</a></div></section>
-<section class="block roomy">{sec("04", T["h_lab"], "lab/")}
-{lab_rows(C["home"]["lab_count"])}</section>
+<section class="home-reading">{sec(None, T["home_reading"])}
+<div class="home-reading-links">
+<a href="books/"><b>{T["home_books"]}</b><span>{T["home_books_desc"]}</span></a>
+<a href="writing/"><b>{T["home_writing"]}</b><span>{T["home_writing_desc"]}</span></a>
+</div></section>
 """
-    page("index.html", f'{S["name"]} — {S["tagline_en"]}', fill(home, 0), 0)
+    page("index.html", f'{S["name"]} — {tagline}', home, 0, desc=T["home_intro"])
 
     works = "".join(
         card(f'{p["slug"]}/', p["cover"], f'{p["title"]} · {p["sub"]}', p["kind"])

@@ -20,10 +20,10 @@ Optional: `video` + `poster`, `note`, `feature` (long-form page, see Lookbook), 
 - Online book: `ebooks` (adds `sub`, `status`, optional `video`, `poster`).
 - Article series entry: append `[title, url]` to an item list in `series`.
 - Featured reading on Writing (6–8 items): `writing_featured` (`url` matching a series item, `theme`, `desc`).
-- Experiment: append `[name, url, description]` to `lab`. `home.lab_count` and `home.writing_count` set how many show on the home page.
+- Experiment: append `[name, url, description]` to `lab`.
 - A usable public website can have its own project page with a verified `demo` link and real screenshots. Remove its duplicate Lab entry when promoting it. GitHub experiment links display “View source”; website links display “Visit website”.
 - Home lead and secondary works: `home.lead` and `home.secondary` (slugs).
-- A lead project can add `home_feature` (`headline`, `desc`, `steps`, `image`, `caption`, `cta`) for a text-and-screenshot spotlight. Use real product media and describe supported actions; keep lifecycle status hidden.
+- A lead project can add `home_feature` (`headline`, `desc`, `image`, `cta`) for a text-and-screenshot spotlight. Use real product media and describe supported actions. Keep lifecycle status hidden.
 
 ## Update a project's status
 Edit `stage`, `status`, `links` and, if needed, `note` in both languages. Check facts at the source (repo README, GitHub Releases) before writing them. Do not claim a release that has no release link.
@@ -49,7 +49,7 @@ Run `python3 sync_github.py --publish --wait`, or double-click `同步个人主�
 - Configure `data/github-sync.json`: `owner`, `publish_repository`, `since` (creation date cutoff, currently 2026-11-22), `exclude` (repository names), and optional `overrides` keyed by lowercase repository name. Each override can supply `name`, `zh`, `en` for bilingual display. Repositories are fetched in creation order with pagination; there is no permanent 'seen' cursor, so an empty repository can be picked up later when it gains content.
 - Only public, owned, non-fork, non-archived repositories with content are eligible. Failures fetching GitHub abort before writing. Managed entries no longer in the eligible public list disappear on the next successful sync.
 - Existing Works, Books, Writing and Lab links are recognized by repository or GitHub Pages URL, ignoring case and trailing slashes. Already represented projects are skipped. The build repeats deduplication so promoting an automatic entry to a full project immediately takes precedence.
-- New entries appear first in Lab, with the first `home.lab_count` also shown on the homepage. Curated project order, screenshots, and handwritten bilingual content are preserved. Automatic entries use the public GitHub description in its original language; without a description, use a neutral localized link description. Add a description in GitHub's About box, or override both languages here. Automatic discovery does not invent feature lists, translate with a model, capture screenshots or promote entries to Selected work; full project pages still follow the editorial workflow above.
+- New entries appear first in Lab. Curated project order, screenshots, and handwritten bilingual content are preserved. Automatic entries use the public GitHub description in its original language. Without a description, use a neutral localized link description. Add a description in GitHub's About box, or override both languages here. Homepage showcases and full project pages follow the editorial workflow above.
 - `data/github-projects.json` is generated; edit the config or curated content instead. It has no run timestamp, so repeating an unchanged sync produces no extra commit. Build/check failure restores the previous snapshot and rebuilds it; nothing is pushed.
 
 Example bilingual override:

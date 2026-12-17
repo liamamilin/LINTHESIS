@@ -13,19 +13,8 @@
     "lead": "glint",
     "secondary": [
       "harness-notes",
-      "cognitoys",
-      "creator-studio",
-      "semantic-direction-theater",
-      "music-taxonomy",
-      "lookbook",
-      "aide",
-      "research2video",
-      "radar",
-      "personalspace",
-      "discovery-taxonomy"
-    ],
-    "lab_count": 3,
-    "writing_count": 4
+      "cognitoys"
+    ]
   },
   "projects": [
     {
@@ -75,14 +64,8 @@
       ],
       "home_feature": {
         "headline": "Give scattered thoughts a structure AI can act on.",
-        "desc": "“Does this plan make sense?” can start with testing assumptions, finding counterexamples and designing a check. Glint brings useful thinking structures to where you work.",
-        "steps": [
-          "Start with a thought",
-          "Choose a method",
-          "Add context and ask AI"
-        ],
+        "desc": "Ask “Does this plan make sense?” and Glint helps you choose a method, spell out what you’re assuming and tell AI how to test it.",
         "image": "img/projects/glint-card-detail-20261128.jpg",
-        "caption": "From the right context to a complete instruction · actual interface",
         "cta": "Explore Glint"
       }
     },
