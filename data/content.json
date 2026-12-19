@@ -1843,6 +1843,11 @@
   ],
   "lab": [
     [
+      "Base · 领域实例图鉴",
+      "https://liamamilin.github.io/domain-instance-gallery/",
+      "按领域浏览和对比可交互的实例，从视觉风格与文档版式到定价、实验设计和系统架构，找出适合当前任务的做法。"
+    ],
+    [
       "Gallery Taxonomy · Python 操作案例库",
       "https://liamamilin.github.io/Gallery-for-te/",
       "按主题浏览 Python 库的具体操作和代码示例，覆盖数据处理、模型 API、RAG 与 Agent 工作流。"

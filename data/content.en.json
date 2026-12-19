@@ -1847,6 +1847,11 @@
   ],
   "lab": [
     [
+      "Base · Domain Instance Gallery",
+      "https://liamamilin.github.io/domain-instance-gallery/",
+      "Browse and compare interactive examples across visual style, document layout, pricing, experiment design and system architecture to find an approach for the task at hand."
+    ],
+    [
       "Gallery Taxonomy · Python Operation Gallery",
       "https://liamamilin.github.io/Gallery-for-te/",
       "Browse concrete Python operations and code examples by topic, from data processing and model APIs to RAG and agent workflows."
