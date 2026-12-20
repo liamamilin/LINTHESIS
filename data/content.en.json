@@ -227,11 +227,12 @@
       "title": "Semantic Direction Theater",
       "sub": "Interactive scenes for 35 semantic categories",
       "one_liner": "Explore existence, change, cognition and intention through animated scenes, stories and English expression challenges.",
-      "intro": "An interactive theater organized around 35 semantic categories. Choose a direction, observe a causal scene, then compare expressions through connected stories and usage challenges. Each category places vocabulary alongside concrete situations and conceptual distinctions.",
+      "intro": "Explore English expressions across 35 semantic categories. Choose a direction, observe a causal scene, then compare related expressions through connected stories, usage challenges and guides. The guides cover 201 semantic directions and explain individual expressions with examples and Chinese translations.",
       "features": [
         "35 semantic categories spanning existence, motion, exchange, cognition, emotion and social interaction",
         "Causal scenes, connected stories and usage challenges",
         "Select English expressions to trigger animation and speech, alongside Chinese explanations",
+        "Usage guides for 201 semantic directions distinguish related expressions with bilingual examples",
         "Search categories and compare the boundaries between related concepts"
       ],
       "slug": "semantic-direction-theater",
@@ -1849,12 +1850,12 @@
     [
       "Base · Domain Instance Gallery",
       "https://liamamilin.github.io/domain-instance-gallery/",
-      "Browse and compare interactive examples across visual style, document layout, pricing, experiment design and system architecture to find an approach for the task at hand."
+      "Browse and compare 834 interactive examples across 12 domains, including visual style, document layout, pricing, experiment design, system architecture and team collaboration."
     ],
     [
       "Gallery Taxonomy · Python Operation Gallery",
       "https://liamamilin.github.io/Gallery-for-te/",
-      "Browse concrete Python operations and code examples by topic, from data processing and model APIs to RAG and agent workflows."
+      "Explore 123 tool-specific Python galleries with plain-language explanations and code examples for data processing, model APIs, RAG and agent workflows."
     ],
     [
       "Novel Writing Runtime",
