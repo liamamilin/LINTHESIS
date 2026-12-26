@@ -1848,9 +1848,14 @@
   ],
   "lab": [
     [
+      "Awesome How · 牛逼How",
+      "https://liamamilin.github.io/awesome-how/",
+      "Explore 178 practical guides in Chinese, from rehearsing a technical talk to writing actionable meeting notes. The guides draw on public examples compiled with AI assistance."
+    ],
+    [
       "Base · Domain Instance Gallery",
       "https://liamamilin.github.io/domain-instance-gallery/",
-      "Browse and compare 834 interactive examples across 12 domains, including visual style, document layout, pricing, experiment design, system architecture and team collaboration."
+      "Compare 914 examples across 12 domains, from visual style and interface design to system architecture. Combine examples in the Cross-Gallery Studio to create a project brief."
     ],
     [
       "Gallery Taxonomy · Python Operation Gallery",

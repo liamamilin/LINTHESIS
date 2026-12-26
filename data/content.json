@@ -1844,9 +1844,14 @@
   ],
   "lab": [
     [
+      "牛逼How · Awesome How",
+      "https://liamamilin.github.io/awesome-how/",
+      "从排练技术演讲到写出可执行的会议纪要，用 AI 辅助整理公开实践，形成 178 篇可以照着做的方法指南。"
+    ],
+    [
       "Base · 领域实例图鉴",
       "https://liamamilin.github.io/domain-instance-gallery/",
-      "在 12 个领域中浏览和比较 834 个可交互实例，涵盖视觉风格、文档版式、定价、实验设计、系统架构和团队协作。"
+      "在 12 个领域中比较 914 个实例，从视觉风格、界面交互到系统架构，还能在跨模块工作台组合实例，生成一份项目简报。"
     ],
     [
       "Gallery Taxonomy · Python 操作案例库",
