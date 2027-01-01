@@ -225,11 +225,59 @@
       ]
     },
     {
+      "slug": "spatial-metacognitive-language",
+      "title": "空间元认知表征体系",
+      "sub": "用空间模型推演复杂机制",
+      "kind": "网站 / 互动学习",
+      "stage": "live",
+      "status": "",
+      "platform": "Web · 可离线使用",
+      "tech": "HTML · CSS · JavaScript · SVG",
+      "one_liner": "把抽象概念画成可以动手改变的空间模型，逐步观察一个条件如何影响整个系统。",
+      "intro": "为什么一条路走得越久，换路就越难？在路径依赖实验里，可以沿时间轴推进，观察切换阻力怎样增加，再调整外部冲击的强度，看看什么条件能打破锁定。工作台用这类实验帮助你理解复杂机制，练习从中提取关键关系并检验自己的判断。",
+      "features": [
+        "在全局、核心交互和局部剖面之间切换，观察同一系统在不同尺度下的结构",
+        "用 5+1 表征体系和 10 个认知算子描述实体之间的关系，比较不同的空间表达",
+        "在四步推演实验室里探索幸存者偏差、路径依赖与负反馈稳态",
+        "在自由沙盒中用最多三个实体搭建模型，改变条件并逐步推演结果"
+      ],
+      "cover": "img/projects/spatial-metacognitive-language.jpg",
+      "gallery": [
+        "img/projects/spatial-metacognitive-language.jpg",
+        "img/projects/spatial-metacognitive-lab.jpg"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "label": "打开互动工作台",
+          "url": "https://liamamilin.github.io/Spatial-recognitive-language/"
+        },
+        {
+          "kind": "source",
+          "label": "GitHub",
+          "url": "https://github.com/liamamilin/Spatial-recognitive-language"
+        }
+      ],
+      "related": [
+        [
+          "works",
+          "cognitoys",
+          "通过拖动和对比，练习把一个概念用到新情境中。"
+        ],
+        [
+          "works",
+          "semantic-direction-theater",
+          "在对话里练习如何用语言检验一条推断。"
+        ]
+      ]
+    },
+    {
       "title": "语义方向剧场",
       "sub": "35 类语义的互动记忆实验",
       "one_liner": "把存在、变化、认知与意愿放进可操作的场景，在动画、故事与挑战中比较英语表达。",
       "intro": "沿 35 个语义小类探索英文表达。选择一个语义方向，在因果舞台观察变化，再用串联故事、语感挑战和表达指南比较相近说法。指南覆盖 201 个语义方向，为具体表达提供用法说明、例句和中译。",
       "features": [
+        "从《语言学习三层基本功体系》前言进入互动序章，在检票实验中练习 18 个认知操作",
         "35 个语义小类，覆盖存在、位移、交换、认知、情感和社会互动等领域",
         "因果舞台、串联故事与语感挑战三种探索方式",
         "选择英文表达触发动画与朗读，对照中文解释理解差别",
@@ -1846,6 +1894,16 @@
   ],
   "lab": [
     [
+      "Coordinate · 个人与世界坐标体系",
+      "https://github.com/liamamilin/coordinate",
+      "把个人的需要和选择放到现实约束中考察，结合认知地图与反例，检验五类行动各自适用的条件。"
+    ],
+    [
+      "Harness Engineering",
+      "https://github.com/liamamilin/harness-engineering",
+      "从模型能力和任务约束出发，比较智能体的工程方案。按 14 类问题查阅设计取舍、失效模式和证据，并用原型与实验验证机制。"
+    ],
+    [
       "牛逼How · Awesome How",
       "https://liamamilin.github.io/awesome-how/",
       "从排练技术演讲到写出可执行的会议纪要，用 AI 辅助整理公开实践，形成 178 篇可以照着做的方法指南。"
@@ -1853,7 +1911,7 @@
     [
       "Base · 领域实例图鉴",
       "https://liamamilin.github.io/domain-instance-gallery/",
-      "在 12 个领域中比较 914 个实例，从视觉风格、界面交互到系统架构，还能在跨模块工作台组合实例，生成一份项目简报。"
+      "在 13 个领域中比较 938 个实例，涵盖界面交互、系统架构和参与与传播机制。可在跨模块工作台组合实例，生成项目简报。"
     ],
     [
       "Gallery Taxonomy · Python 操作案例库",
@@ -1893,7 +1951,7 @@
     [
       "Skills",
       "https://liamamilin.github.io/skills/",
-      "个人可复用技能库，收录操作案例库生成、独立判断、记忆编码和音乐视频创作等 Skill 与示例。"
+      "8 个可复用技能，涵盖结构分析与趋势推演、独立判断、领域认知模型的构建与校准、资源映射等方法。"
     ],
     [
       "COP Studio",
