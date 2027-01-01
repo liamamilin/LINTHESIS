@@ -216,11 +216,11 @@ def home_works():
                      f'<span class="spotlight-go">{e(spotlight["cta"])}</span></div>'
                      f'<div class="spotlight-media">{img(spotlight["image"], lead["title"] + " " + T["shot_alt"], abase(0), lazy=False)}</div></a>')
     sec_html = "".join(
-        f'<a class="card wide" href="works/{p["slug"]}/"><div class="tile">{img(p["cover"], "", abase(0))}</div>'
+        f'<a class="card wide" href="works/{p["slug"]}/"><div class="tile">{img(p.get("home_cover", p["cover"]), "", abase(0))}</div>'
         f'<div class="cap"><b>{e(p["title"])}</b><em>{e(p["one_liner"])}</em></div></a>'
         for p in second)
     return (f'<section class="home-works">{sec(None, T["home_works"], "works/", T["all_works"])}{lead_html}'
-            f'<div class="grid two">{sec_html}</div></section>')
+            f'<div class="grid supporting">{sec_html}</div></section>')
 
 
 def related_html(items):

@@ -12,6 +12,7 @@
   "home": {
     "lead": "glint",
     "secondary": [
+      "aide",
       "harness-notes",
       "cognitoys"
     ]
@@ -1216,6 +1217,7 @@
       "platform": "macOS 14+ · Apple silicon",
       "tech": "SwiftUI / AppKit · Python · Ollama",
       "cover": "img/projects/aide-1.jpg",
+      "home_cover": "img/projects/aide-quick-panel.png",
       "gallery": [
         "img/projects/aide-1.jpg",
         "img/projects/aide-2.jpg"
